@@ -1,0 +1,8 @@
+.DS_Store
+.env
+отчеты_рексис/
+Снимок*
+**/.venv/
+**/__pycache__/
+**/datasets/
+**/data/
